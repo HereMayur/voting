@@ -1,0 +1,61 @@
+# OS junk
+.DS_Store
+Thumbs.db
+
+# Node modules
+node_modules/
+frontend/node_modules/
+backend/node_modules/
+
+# Build outputs
+dist/
+frontend/dist/
+backend/build/
+coverage/
+
+# Logs
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+logs/
+*.log
+
+# Env and secrets
+.env
+.env.*
+backend/.env
+frontend/.env
+frontend/.env.local
+frontend/.env.*.local
+
+# Cache and tooling
+.cache/
+.tmp/
+.idea/
+.vscode/
+.eslintcache
+
+# NPM lockfiles (optional ignore; keep if you prefer reproducible installs)
+# package-lock.json
+# frontend/package-lock.json
+# backend/package-lock.json
+
+# Uploads / runtime storage
+backend/uploads/
+uploads/
+frontend/public/uploads/
+
+# Vue / CLI artifacts
+*.tsbuildinfo
+.next/
+out/
+
+frontend/dist
+backend/build
+backend/node_modules
+frontend/node_modules
+backend/uploads
+frontend/public/uploads
+backend/package-lock.json
+frontend/package-lock.json
