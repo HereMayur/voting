@@ -6,13 +6,13 @@ A comprehensive full-stack application for secure voter verification and fraud d
 
 \`\`\`
 voter-monitoring-system/
-├── backend/          # Node.js + Express + MongoDB API
+├── server/          # Node.js + Express + MongoDB API
 │   ├── models/       # Database schemas
 │   ├── routes/       # API endpoints
 │   ├── middleware/   # Authentication & validation
 │   ├── services/     # Fraud detection algorithms
 │   └── scripts/      # Database seeding
-└── frontend/         # Vue 2 + Vuetify application
+└── client/         # Vue 2 + Vuetify application
     ├── src/
     │   ├── components/
     │   ├── views/
@@ -52,7 +52,7 @@ cd voter-monitoring-system
 
 ### 2. Backend Setup
 \`\`\`bash
-cd backend
+cd server
 
 # Install dependencies
 npm install
@@ -76,7 +76,7 @@ npm start
 
 ### 3. Frontend Setup
 \`\`\`bash
-cd ../frontend
+cd ../client
 
 # Install dependencies
 npm install
@@ -89,14 +89,6 @@ echo "VUE_APP_SOCKET_URL=http://localhost:5000" >> .env.local
 npm run serve
 # Frontend runs on http://localhost:8080
 \`\`\`
-
-## 🔑 Default Login Credentials
-
-| Role | Email | Password |
-|------|-------|----------|
-| **Admin** | admin@election.gov.in | admin123 |
-| **Officer** | officer1@election.gov.in | officer123 |
-| **Public** | john@example.com | public123 |
 
 ## 🌐 Application URLs
 
@@ -194,19 +186,19 @@ VUE_APP_SOCKET_URL=http://localhost:5000
 
 ### Backend Development
 \`\`\`bash
-cd backend
+cd server
 npm run dev  # Uses nodemon for auto-restart
 \`\`\`
 
 ### Frontend Development
 \`\`\`bash
-cd frontend
+cd client
 npm run serve  # Hot reload development server
 \`\`\`
 
 ### Database Management
 \`\`\`bash
-cd backend
+cd server
 npm run seed  # Seed fresh data
 \`\`\`
 
